@@ -13,12 +13,8 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="33%"| Link to Repo
 |-
 | Example Student
-| https://github.com/bcb420-2023/ExampleStudent/wiki
-| https://github.com/bcb420-2023/ExampleStudent
-|-
-| Yasamin Nouri Jelyani
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani
+| https://github.com/bcb420-2022/ExampleStudent/wiki
+| https://github.com/bcb420-2022/ExampleStudent
 |}
 
 
@@ -36,4 +32,18 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |
 |
+|}
+
+== Homework Assignment - Due Feb 28, 2023 ==
+
+See quercus for details.
+
+== Annotation Resources ==
+
+{|
+!width="50%"| Annotation Resource
+!width="50%"| Student
+|-
+| [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
+| Example Student
 |}
