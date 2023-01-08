@@ -23,6 +23,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | ChengYue Zhang
 | https://github.com/bcb420-2023/ChengYue_Zhang/wiki
 | https://github.com/bcb420-2023/ChengYue_Zhang
+|-
+| Huilin Niu
+| https://github.com/bcb420-2023/Huilin_Niu/wiki
+| https://github.com/bcb420-2023/Huilin_Niu
 |-}
 
 
