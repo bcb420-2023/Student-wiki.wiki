@@ -19,7 +19,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yasamin Nouri Jelyani
 | https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
 | https://github.com/bcb420-2023/Yasamin_NouriJelyani
-|}
+|-
+| ChengYue Zhang
+| https://github.com/bcb420-2023/ChengYue_Zhang/wiki
+| https://github.com/bcb420-2023/ChengYue_Zhang
+|-}
 
 
 == Assignment #1 - Sign up page ==
