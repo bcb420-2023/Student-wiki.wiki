@@ -31,6 +31,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jun Ni Du
 | https://github.com/bcb420-2023/JunNi_Du/wiki
 | https://github.com/bcb420-2023/JunNi_Du
+|-
+| Maryam Hasanzadehkiabi
+| https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki
+| https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi
 |-}
 
 == Assignment #1 - Sign up page ==
