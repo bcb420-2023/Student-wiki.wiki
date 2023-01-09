@@ -35,6 +35,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Maryam Hasanzadehkiabi
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi
+|-
+| Metyu Melkonyan
+| https://github.com/bcb420-2023/Metyu_Melkonyan/wiki
+| https://github.com/bcb420-2023/Metyu_Melkonyan
+|-
+
 |-}
 
 
