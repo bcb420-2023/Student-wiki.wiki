@@ -27,6 +27,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Huilin Niu
 | https://github.com/bcb420-2023/Huilin_Niu/wiki
 | https://github.com/bcb420-2023/Huilin_Niu
+|-
+| Jun Ni Du
+| https://github.com/bcb420-2023/JunNi_Du/wiki
+| https://github.com/bcb420-2023/JunNi_Du
 |-}
 
 
