@@ -35,6 +35,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Maryam Hasanzadehkiabi
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi
+|-
+| Angela Ng
+| https://github.com/bcb420-2023/Angela_Ng/wiki
+| https://github.com/bcb420-2023/Angela_Ng
 |-}
 
 == Assignment #1 - Sign up page ==
