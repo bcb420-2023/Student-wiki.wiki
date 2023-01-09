@@ -43,6 +43,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Angela Ng
 | https://github.com/bcb420-2023/Angela_Ng/wiki
 | https://github.com/bcb420-2023/Angela_Ng
+|-
+| Arianne Christina Beauregard
+| https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki
+| https://github.com/bcb420-2023/ArianneChristina_Beauregard
 |-}
 
 == Assignment #1 - Sign up page ==
