@@ -44,7 +44,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/Angela_Ng/wiki
 | https://github.com/bcb420-2023/Angela_Ng
 |-
-
+| Veronica Chang
+| https://github.com/bcb420-2023/Veronica_Chang/wiki
+| https://github.com/bcb420-2023/Veronica_Chang
 |-}
 
 
