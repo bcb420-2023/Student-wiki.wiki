@@ -55,6 +55,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kuan Pang
 | https://github.com/bcb420-2023/Kuan_Pang/wiki
 | https://github.com/bcb420-2023/Kuan_Pang
+|-
+| Fangyi Li
+| https://github.com/bcb420-2023/Fangyi_Li/wiki
+| https://github.com/bcb420-2023/Fangyi_Li
 |-}
 
 == Assignment #1 - Sign up page ==
