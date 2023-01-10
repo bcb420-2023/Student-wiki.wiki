@@ -63,6 +63,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Angela Uzelac
 | https://github.com/bcb420-2023/Angela_Uzelac/wiki
 | https://github.com/bcb420-2023/Angela_Uzelac
+|-
+| Karen Liu
+| https://github.com/bcb420-2023/Karen_Liu/wiki
+| https://github.com/bcb420-2023/Karen_Liu
 |-}
 
 == Assignment #1 - Sign up page ==
