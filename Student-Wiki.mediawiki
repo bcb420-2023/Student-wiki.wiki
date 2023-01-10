@@ -51,6 +51,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tianyan Zhou
 | https://github.com/bcb420-2023/Tianyan_Zhou/wiki
 | https://github.com/bcb420-2023/Tianyan_Zhou
+|-
+| Kuan Pang
+| https://github.com/bcb420-2023/Kuan_Pang/wiki
+| https://github.com/bcb420-2023/Kuan_Pang
 |-}
 
 
