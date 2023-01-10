@@ -67,6 +67,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Karen Liu
 | https://github.com/bcb420-2023/Karen_Liu/wiki
 | https://github.com/bcb420-2023/Karen_Liu
+|-
+| Jun Hyuk Park
+| https://github.com/bcb420-2023/JunHyuk_Park/wiki
+| https://github.com/bcb420-2023/JunHyuk_Park
 |-}
 
 == Assignment #1 - Sign up page ==
