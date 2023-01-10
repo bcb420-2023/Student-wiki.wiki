@@ -63,6 +63,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Fangyi Li
 | https://github.com/bcb420-2023/Fangyi_Li/wiki
 | https://github.com/bcb420-2023/Fangyi_Li
+|-
+| Jun Hyuk Park
+| https://github.com/bcb420-2023/JunHyuk_Park/wiki
+| https://github.com/bcb420-2023/JunHyuk_Park
 |-}
 
 
