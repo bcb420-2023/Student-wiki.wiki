@@ -67,7 +67,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jun Hyuk Park
 | https://github.com/bcb420-2023/JunHyuk_Park/wiki
 | https://github.com/bcb420-2023/JunHyuk_Park
-|-}
+|-
+| Jielin Yang
+| https://github.com/bcb420-2023/Jielin_Yang/wiki
+| https://github.com/bcb420-2023/Jielin_Yang
+|}
 
 
 == Assignment #1 - Sign up page ==
