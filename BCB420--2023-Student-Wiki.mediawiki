@@ -75,7 +75,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jielin Yang
 | https://github.com/bcb420-2023/Jielin_Yang/wiki
 | https://github.com/bcb420-2023/Jielin_Yang
--}
+| -}
 
 == Assignment #1 - Sign up page ==
 
