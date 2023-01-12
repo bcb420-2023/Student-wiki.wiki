@@ -83,6 +83,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tatsuya Seamus Corlett
 | https://github.com/bcb420-2023/Tatsuya_Corlett/wiki
 | https://github.com/bcb420-2023/Tatsuya_Corlett
+|-
+| Annie Liu
+| https://github.com/bcb420-2023/Annie_Liu/wiki
+| https://github.com/bcb420-2023/Annie_Liu
 |}
 
 == Assignment #1 - Sign up page ==
