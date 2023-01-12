@@ -16,6 +16,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/ExampleStudent/wiki
 | https://github.com/bcb420-2023/ExampleStudent
 |-
+| Jae Hyung Jung
+| https://github.com/bcb420-2023/JaeHyung_Jung/wiki
+| https://github.com/bcb420-2023/JaeHyung_Jung
+|-
 | Yasamin Nouri Jelyani
 | https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
 | https://github.com/bcb420-2023/Yasamin_NouriJelyani
