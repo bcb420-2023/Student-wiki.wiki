@@ -75,6 +75,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mingzheng Liu
 | https://github.com/bcb420-2023/Mingzheng_Liu/wiki
 | https://github.com/bcb420-2023/Mingzheng_Liu
+|-
+| Vivian Wang
+| https://github.com/bcb420-2023/Vivian_Wang/wiki
+| https://github.com/bcb420-2023/Vivian_Wang
 |}
 
 
