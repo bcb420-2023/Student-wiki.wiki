@@ -79,6 +79,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mingzheng Liu
 | https://github.com/bcb420-2023/Mingzheng_Liu/wiki
 | https://github.com/bcb420-2023/Mingzheng_Liu
+|-
+| Tatsuya Seamus Corlett
+| https://github.com/bcb420-2023/Tatsuya_Corlett/wiki
+| https://github.com/bcb420-2023/Tatsuya_Corlett
 |}
 
 == Assignment #1 - Sign up page ==
