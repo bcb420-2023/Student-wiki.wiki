@@ -107,6 +107,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ruoxuan (Rochelle) Wang
 | https://github.com/bcb420-2023/Ruoxuan_Wang/wiki
 | https://github.com/bcb420-2023/Ruoxuan_Wang
+|-
+| Jiayang Sun
+| https://github.com/bcb420-2023/Jiayang_Sun/wiki
+| https://github.com/bcb420-2023/Jiayang_Sun
 |}
 
 == Assignment #1 - Sign up page ==
