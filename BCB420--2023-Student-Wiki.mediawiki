@@ -95,6 +95,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Vivian Wang
 | https://github.com/bcb420-2023/Vivian_Wang/wiki
 | https://github.com/bcb420-2023/Vivian_Wang
+|-
+| Babak Eric Jadidzadeh
+| https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki
+| https://github.com/bcb420-2023/BabakEric_Jadidzadeh
 |}
 
 == Assignment #1 - Sign up page ==
