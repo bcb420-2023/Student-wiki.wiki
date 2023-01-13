@@ -99,6 +99,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Babak Eric Jadidzadeh
 | https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki
 | https://github.com/bcb420-2023/BabakEric_Jadidzadeh
+|-
+| Wing Lam
+| https://github.com/bcb420-2023/Wing_Lam/wiki
+| https://github.com/bcb420-2023/Wing_Lam
 |}
 
 == Assignment #1 - Sign up page ==
