@@ -115,6 +115,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Shuzo Fukunaga
 | https://github.com/bcb420-2023/Shuzo_Fukunaga/wiki
 | https://github.com/bcb420-2023/Shuzo_Fukunaga
+|-
+| Shahzada Muhammad Shameel Farooq
+| https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki
+| https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq
 |}
 
 == Assignment #1 - Sign up page ==
