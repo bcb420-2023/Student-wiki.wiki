@@ -111,6 +111,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiayang Sun
 | https://github.com/bcb420-2023/Jiayang_Sun/wiki
 | https://github.com/bcb420-2023/Jiayang_Sun
+|-
+| Shuzo Fukunaga
+| https://github.com/bcb420-2023/Shuzo_Fukunaga/wiki
+| https://github.com/bcb420-2023/Shuzo_Fukunaga
 |}
 
 == Assignment #1 - Sign up page ==
