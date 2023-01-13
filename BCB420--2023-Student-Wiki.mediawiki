@@ -123,6 +123,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Shauna Vronces
 | https://github.com/bcb420-2023/Shauna_Vronces/wiki
 | https://github.com/bcb420-2023/Shauna_Vronces
+|-
+| Helena Jovic
+| https://github.com/bcb420-2023/Helena_Jovic/wiki
+| https://github.com/bcb420-2023/Helena_Jovic
 |}
 
 == Assignment #1 - Sign up page ==
