@@ -127,6 +127,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Helena Jovic
 | https://github.com/bcb420-2023/Helena_Jovic/wiki
 | https://github.com/bcb420-2023/Helena_Jovic
+|-
+| Ruicong Zong 
+| https://github.com/bcb420-2023/Ruicong_Zong/wiki
+| https://github.com/bcb420-2023/Ruicong_Zong
 |}
 
 == Assignment #1 - Sign up page ==
