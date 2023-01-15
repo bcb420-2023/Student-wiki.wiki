@@ -99,6 +99,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Helena Jovic
 | https://github.com/bcb420-2023/Helena_Jovic/wiki
 | https://github.com/bcb420-2023/Helena_Jovic
+|-
+| Samantha Pang
+| https://github.com/bcb420-2023/Samantha_Pang/wiki
+| https://github.com/bcb420-2023/Samantha_Pang
 |}
 
 
