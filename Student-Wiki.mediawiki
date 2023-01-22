@@ -16,29 +16,65 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2022/ExampleStudent/wiki
 | https://github.com/bcb420-2022/ExampleStudent
 |-
-| Yasamin Nouri Jelyani
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani
+| Arianne Christina Beauregard
+| https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki
+| https://github.com/bcb420-2023/ArianneChristina_Beauregard
 |-
-| ChengYue Zhang
-| https://github.com/bcb420-2023/ChengYue_Zhang/wiki
-| https://github.com/bcb420-2023/ChengYue_Zhang
+| Veronica Chang
+| https://github.com/bcb420-2023/Veronica_Chang/wiki
+| https://github.com/bcb420-2023/Veronica_Chang
 |-
-| Huilin Niu
-| https://github.com/bcb420-2023/Huilin_Niu/wiki
-| https://github.com/bcb420-2023/Huilin_Niu
+| Tatsuya Seamus Corlett
+| https://github.com/bcb420-2023/Tatsuya_Corlett/wiki
+| https://github.com/bcb420-2023/Tatsuya_Corlett
 |-
 | Jun Ni Du
 | https://github.com/bcb420-2023/JunNi_Du/wiki
 | https://github.com/bcb420-2023/JunNi_Du
 |-
-| Benjamin Tudor Price
-| https://github.com/bcb420-2023/BenjaminTudor_Price/wiki
-| https://github.com/bcb420-2023/BenjaminTudor_Price
+| Shahzada Muhammad Shameel Farooq
+| https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki
+| https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq
+|-
+| Shuzo Fukunaga
+| https://github.com/bcb420-2023/Shuzo_Fukunaga/wiki
+| https://github.com/bcb420-2023/Shuzo_Fukunaga
 |-
 | Maryam Hasanzadehkiabi
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki
 | https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi
+|-
+| Babak Eric Jadidzadeh
+| https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki
+| https://github.com/bcb420-2023/BabakEric_Jadidzadeh
+|-
+| Helena Jovic
+| https://github.com/bcb420-2023/Helena_Jovic/wiki
+| https://github.com/bcb420-2023/Helena_Jovic
+|-
+| Jae Hyung Jung
+| https://github.com/bcb420-2023/JaeHyung_Jung/wiki
+| https://github.com/bcb420-2023/JaeHyung_Jung
+|-
+| Wing Lam
+| https://github.com/bcb420-2023/Wing_Lam/wiki
+| https://github.com/bcb420-2023/Wing_Lam
+|-
+| Fangyi Li
+| https://github.com/bcb420-2023/Fangyi_Li/wiki
+| https://github.com/bcb420-2023/Fangyi_Li
+|-
+| Annie Liu
+| https://github.com/bcb420-2023/Annie_Liu/wiki
+| https://github.com/bcb420-2023/Annie_Liu
+|-
+| Karen Liu
+| https://github.com/bcb420-2023/Karen_Liu/wiki
+| https://github.com/bcb420-2023/Karen_Liu
+|-
+| Mingzheng Liu
+| https://github.com/bcb420-2023/Mingzheng_Liu/wiki
+| https://github.com/bcb420-2023/Mingzheng_Liu
 |-
 | Metyu Melkonyan
 | https://github.com/bcb420-2023/Metyu_Melkonyan/wiki
@@ -48,62 +84,67 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/Angela_Ng/wiki
 | https://github.com/bcb420-2023/Angela_Ng
 |-
-| Arianne Christina Beauregard
-| https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki
-| https://github.com/bcb420-2023/ArianneChristina_Beauregard
+| Yasamin Nouri Jelyani
+| https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
+| https://github.com/bcb420-2023/Yasamin_NouriJelyani
 |-
-| Veronica Chang
-| https://github.com/bcb420-2023/Veronica_Chang/wiki
-| https://github.com/bcb420-2023/Veronica_Chang
-|-
-| Tianyan Zhou
-| https://github.com/bcb420-2023/Tianyan_Zhou/wiki
-| https://github.com/bcb420-2023/Tianyan_Zhou
+| Huilin Niu
+| https://github.com/bcb420-2023/Huilin_Niu/wiki
+| https://github.com/bcb420-2023/Huilin_Niu
 |-
 | Kuan Pang
 | https://github.com/bcb420-2023/Kuan_Pang/wiki
 | https://github.com/bcb420-2023/Kuan_Pang
 |-
-| Fangyi Li
-| https://github.com/bcb420-2023/Fangyi_Li/wiki
-| https://github.com/bcb420-2023/Fangyi_Li
+| Samantha Pang
+| https://github.com/bcb420-2023/Samantha_Pang/wiki
+| https://github.com/bcb420-2023/Samantha_Pang
 |-
 | Jun Hyuk Park
 | https://github.com/bcb420-2023/JunHyuk_Park/wiki
 | https://github.com/bcb420-2023/JunHyuk_Park
 |-
-| Jielin Yang
-| https://github.com/bcb420-2023/Jielin_Yang/wiki
-| https://github.com/bcb420-2023/Jielin_Yang
+| Benjamin Tudor Price
+| https://github.com/bcb420-2023/BenjaminTudor_Price/wiki
+| https://github.com/bcb420-2023/BenjaminTudor_Price
 |-
-| Mingzheng Liu
-| https://github.com/bcb420-2023/Mingzheng_Liu/wiki
-| https://github.com/bcb420-2023/Mingzheng_Liu
+| Jiayang Sun
+| https://github.com/bcb420-2023/Jiayang_Sun/wiki
+| https://github.com/bcb420-2023/Jiayang_Sun
 |-
-| Vivian Wang
-| https://github.com/bcb420-2023/Vivian_Wang/wiki
-| https://github.com/bcb420-2023/Vivian_Wang
+| Angela Uzelac
+| https://github.com/bcb420-2023/Angela_Uzelac/wiki
+| https://github.com/bcb420-2023/Angela_Uzelac
 |-
-| Babak Eric Jadidzadeh
-| https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki
-| https://github.com/bcb420-2023/BabakEric_Jadidzadeh
+| Shauna Vronces
+| https://github.com/bcb420-2023/Shauna_Vronces/wiki
+| https://github.com/bcb420-2023/Shauna_Vronces
 |-
 | Ruoxuan (Rochelle) Wang
 | https://github.com/bcb420-2023/Ruoxuan_Wang/wiki
 | https://github.com/bcb420-2023/Ruoxuan_Wang
 |-
-| Wing Lam
-| https://github.com/bcb420-2023/Wing_Lam/wiki
-| https://github.com/bcb420-2023/Wing_Lam
+| Vivian Wang
+| https://github.com/bcb420-2023/Vivian_Wang/wiki
+| https://github.com/bcb420-2023/Vivian_Wang
 |-
-| Helena Jovic
-| https://github.com/bcb420-2023/Helena_Jovic/wiki
-| https://github.com/bcb420-2023/Helena_Jovic
+| Jielin Yang
+| https://github.com/bcb420-2023/Jielin_Yang/wiki
+| https://github.com/bcb420-2023/Jielin_Yang
 |-
-| Samantha Pang
-| https://github.com/bcb420-2023/Samantha_Pang/wiki
-| https://github.com/bcb420-2023/Samantha_Pang
+| ChengYue Zhang
+| https://github.com/bcb420-2023/ChengYue_Zhang/wiki
+| https://github.com/bcb420-2023/ChengYue_Zhang
+|-
+| Tianyan Zhou
+| https://github.com/bcb420-2023/Tianyan_Zhou/wiki
+| https://github.com/bcb420-2023/Tianyan_Zhou
+|-
+| Ruicong Zong 
+| https://github.com/bcb420-2023/Ruicong_Zong/wiki
+| https://github.com/bcb420-2023/Ruicong_Zong
 |}
+
 
 
 == Assignment #1 - Sign up page ==
