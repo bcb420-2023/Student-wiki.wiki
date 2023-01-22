@@ -84,13 +84,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/Angela_Ng/wiki
 | https://github.com/bcb420-2023/Angela_Ng
 |-
-| Yasamin Nouri Jelyani
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
-| https://github.com/bcb420-2023/Yasamin_NouriJelyani
-|-
 | Huilin Niu
 | https://github.com/bcb420-2023/Huilin_Niu/wiki
 | https://github.com/bcb420-2023/Huilin_Niu
+|-
+| Yasamin Nouri Jelyani
+| https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki
+| https://github.com/bcb420-2023/Yasamin_NouriJelyani
 |-
 | Kuan Pang
 | https://github.com/bcb420-2023/Kuan_Pang/wiki
@@ -104,13 +104,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/JunHyuk_Park/wiki
 | https://github.com/bcb420-2023/JunHyuk_Park
 |-
-| Benjamin Tudor Price
-| https://github.com/bcb420-2023/BenjaminTudor_Price/wiki
-| https://github.com/bcb420-2023/BenjaminTudor_Price
-|-
 | Jiayang Sun
 | https://github.com/bcb420-2023/Jiayang_Sun/wiki
 | https://github.com/bcb420-2023/Jiayang_Sun
+|-
+| Benjamin Tudor Price
+| https://github.com/bcb420-2023/BenjaminTudor_Price/wiki
+| https://github.com/bcb420-2023/BenjaminTudor_Price
 |-
 | Angela Uzelac
 | https://github.com/bcb420-2023/Angela_Uzelac/wiki
