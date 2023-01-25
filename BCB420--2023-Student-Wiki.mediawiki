@@ -143,6 +143,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ruicong Zong 
 | https://github.com/bcb420-2023/Ruicong_Zong/wiki
 | https://github.com/bcb420-2023/Ruicong_Zong
+|-
+| Nithilan Manimaran
+| https://github.com/bcb420-2023/Nithilan_Manimaran/wiki
+| https://github.com/bcb420-2023/Nithilan_Manimaran
 |}
 
 
@@ -361,6 +365,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Ruicong Zong 
+| 
+| 
+|
+|
+|-
+| Nithilan Manimaran
 | 
 | 
 |
