@@ -347,8 +347,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Jielin Yang
-| 
-| 
+| [GSE135055](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135055)
+| Multi-level transcriptome sequencing identifies COL1A1 as a candidate marker in human heart failure progression
 |
 |
 |-
