@@ -166,6 +166,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | a little old and some issues with the data as this paper has been [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7192922/ retracted]  
 |
 |-
+| Example Student - attempt #2
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
+| Transcriptomic of MKD (MUC1 kidney disease) patient compares to normal derived kidney epithelial cells
+| ✓ Looks good.
+|
+|-
 | Rayan Awad Alim
 | 
 | 
