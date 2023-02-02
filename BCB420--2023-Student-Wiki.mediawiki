@@ -359,7 +359,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jielin Yang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203358 GSE203358]
 | Reduction of Cardiac Fibrosis by Interference With YAP-Dependent Transactivation
-|
+| ✓ Looks good.
 |
 |-
 | ChengYue Zhang
