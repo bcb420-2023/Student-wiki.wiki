@@ -385,6 +385,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 |
 |
+|-
+| Wenzhu Ye
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84402 GSE84402]
+| Expression data from human hepatocellular carcinoma tissues and the correponding non-cancerous tissues
+|
+|
 |}
 
 == Homework Assignment - Due Feb 28, 2023 ==
