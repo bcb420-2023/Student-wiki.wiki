@@ -147,6 +147,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nithilan Manimaran
 | https://github.com/bcb420-2023/Nithilan_Manimaran/wiki
 | https://github.com/bcb420-2023/Nithilan_Manimaran
+|-
+| Wenzhu Ye
+| https://github.com/bcb420-2023/Wenzhu_Ye/wiki
+| https://github.com/bcb420-2023/Wenzhu_Ye
 |}
 
 
