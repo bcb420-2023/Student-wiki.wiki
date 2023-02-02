@@ -317,7 +317,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jun Hyuk Park
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919 GSE198919]
 | Transcriptome and methylation analysis of JMML patients compare to healthy prenatal and postnatal samples
-|
+| ✓ Looks good.
 |
 |-
 | Jiayang Sun
