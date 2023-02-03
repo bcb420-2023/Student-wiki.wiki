@@ -203,13 +203,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tatsuya Seamus Corlett
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162564 GSE162564]
 | Targeting p300/CBP axis in lethal prostate cancer
-|
+| ✓ Looks good.
 |
 |-
 | Jun Ni Du
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186950 GSE186950]
 | Glucocorticoids inhibit human hematopoietic stem cell differentiation toward a common ILC precursor
-|
+| ✓ Looks good.
 |
 |-
 | Shahzada Muhammad Shameel Farooq
@@ -389,7 +389,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wenzhu Ye
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149120 GSE149120]
 | SAM68 promotes Lung adenocarcinoma tumorigenesis by regulating cancer metabolic conversion through alternative splicing
-| 
+| sorry, I don't see any counts data in any of the files associated with this dataset.
 |
 |}
 
