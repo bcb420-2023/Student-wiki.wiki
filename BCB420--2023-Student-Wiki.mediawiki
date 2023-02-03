@@ -363,8 +363,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | ChengYue Zhang
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi GSE162515]
+| Chromatin accessibility associates with protein-RNA correlation in human cancer
 |
 |
 |-
