@@ -387,8 +387,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Wenzhu Ye
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149120 GSE149120]
+| SAM68 promotes Lung adenocarcinoma tumorigenesis by regulating cancer metabolic conversion through alternative splicing
 | 
 |
 |}
