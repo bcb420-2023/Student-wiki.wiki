@@ -387,9 +387,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Wenzhu Ye
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84402 GSE84402]
-| Expression data from human hepatocellular carcinoma tissues and the correponding non-cancerous tissues
-| This dataset only have RAW data associated with it.  There are no counts files.
+| 
+| 
+| 
 |
 |}
 
