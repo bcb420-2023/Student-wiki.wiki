@@ -375,9 +375,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Ruicong Zong 
-| 
-| 
-|
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102956]
+| APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types
+| ✓ Looks good.
 |
 |-
 | Nithilan Manimaran
