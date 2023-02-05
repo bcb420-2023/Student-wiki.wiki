@@ -285,8 +285,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Angela Ng
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116250 GSE116250]
+| RNA-seq of heart failure in human left ventricles
 |
 |
 |-
