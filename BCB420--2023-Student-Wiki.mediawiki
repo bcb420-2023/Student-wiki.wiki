@@ -249,8 +249,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Wing Lam
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155257 GSE155257]
+| MicroRNA Analysis of Human Stroke Brain Tissue Resected during Decompressive Craniectomy/Stroke-Ectomy Surgery
 |
 |
 |-
