@@ -251,7 +251,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wing Lam
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155257 GSE155257]
 | MicroRNA Analysis of Human Stroke Brain Tissue Resected during Decompressive Craniectomy/Stroke-Ectomy Surgery
-|
+| ✓ Looks good.
 |
 |-
 | Fangyi Li
@@ -281,7 +281,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Metyu Melkonyan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164730 GSE164730] 
 | DNA damage contributes to cGAS-STING activation in colon cancer
-|
+| There is no publication associated with this record.  Is there a bioarxiv publication for this?  Will be difficult to understand the dataset fully without a publcation.
 |
 |-
 | Angela Ng
