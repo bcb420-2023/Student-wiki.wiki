@@ -381,9 +381,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Nithilan Manimaran
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197465 GSE197465]
+| Mitochondrial fitness and risk of pancreatic ductal adenocarcinoma
 | 
-| 
-|
 |
 |-
 | Wenzhu Ye
