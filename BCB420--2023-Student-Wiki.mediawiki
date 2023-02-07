@@ -265,8 +265,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Annie Liu
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146532 GSE146532]
+| Airway Epithelial Cell Immunity Is Delayed During Rhinovirus Infection in Asthma and COPD
 |
 |
 |-
