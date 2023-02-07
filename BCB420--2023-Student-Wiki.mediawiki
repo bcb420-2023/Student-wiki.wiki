@@ -243,8 +243,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Jae Hyung Jung
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
+| Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype
 |
 |
 |-
