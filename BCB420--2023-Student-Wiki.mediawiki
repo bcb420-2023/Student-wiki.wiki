@@ -112,6 +112,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/BenjaminTudor_Price/wiki
 | https://github.com/bcb420-2023/BenjaminTudor_Price
 |-
+| Anna Lai
+| https://github.com/bcb420-2023/Anna_Lai/wiki
+| https://github.com/bcb420-2023/Anna_Lai
+|-
 | Angela Uzelac
 | https://github.com/bcb420-2023/Angela_Uzelac/wiki
 | https://github.com/bcb420-2023/Angela_Uzelac
@@ -330,6 +334,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | 
 | 
 |
+|
+|-
+| Anna Lai
+| 
+| 
+| 
 |
 |-
 | Angela Uzelac
