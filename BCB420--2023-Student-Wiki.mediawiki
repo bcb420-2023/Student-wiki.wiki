@@ -245,7 +245,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jae Hyung Jung
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152075 GSE152075]
 | In vivo antiviral host response to SARS-CoV-2 by viral load, sex, and age [dataset I]
-|
+| ✓ Looks good.
 |
 |-
 | Wing Lam
@@ -281,7 +281,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Metyu Melkonyan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158659 GSE158659] 
 | Comprehensive profiling of extracellular RNA in HPV-induced cancers using an improved pipeline for small RNA-seq analysis
-| 
+| This is microRNA expression not RNA expression
 |
 |-
 | Angela Ng
