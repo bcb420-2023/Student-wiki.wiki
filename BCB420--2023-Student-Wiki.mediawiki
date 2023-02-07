@@ -337,8 +337,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Anna Lai
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202985 GSE202985]
+| ELAVL4 protein reduces Alzheimer's disease symptoms in human neuron cell lines as a translation regular 
 | 
 |
 |-
