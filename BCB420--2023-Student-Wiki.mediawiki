@@ -279,8 +279,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Metyu Melkonyan
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164730 GSE164730] 
-| DNA damage contributes to cGAS-STING activation in colon cancer
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158659 GSE158659] 
+| Comprehensive profiling of extracellular RNA in HPV-induced cancers using an improved pipeline for small 
+| RNA-seq analysis
 | There is no publication associated with this record.  Is there a bioarxiv publication for this?  Will be difficult to understand the dataset fully without a publcation.
 |
 |-
