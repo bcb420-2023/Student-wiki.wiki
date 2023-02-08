@@ -297,7 +297,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Huilin Niu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448]
 | RNAseq analysis of human CD4+ regulatory Tregs and Tconvs in COVID-19 and healthy donors isolated from peripheral blood.
-|
+|  ✓ Looks good.
 |
 |-
 | Yasamin Nouri Jelyani
@@ -339,7 +339,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Anna Lai
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202985 GSE202985]
 | ELAVL4 protein reduces Alzheimer's disease symptoms in human neuron cell lines as a translation regular 
-| 
+| There is no counts data associated with this dataset.
 |
 |-
 | Angela Uzelac
@@ -363,7 +363,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Vivian Wang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852]
 | Human Pluripotent Stem Cell-Derived Neural Cells and Brain Organoids Reveal SARS-CoV-2 Neurotropism Predominates in Choroid Plexus Epithelium
-|
+| ✓ Looks good.
 |
 |-
 | Jielin Yang
@@ -387,7 +387,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ruicong Zong 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102956 GSE102956]
 | APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types
-|
+| ✓ Looks good.
 |-
 | Nithilan Manimaran
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197465 GSE197465]
