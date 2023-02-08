@@ -283,8 +283,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Metyu Melkonyan
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111892 GSE111892] 
-| Single-cell transcriptomic analysis of tissue resident memory T cells in human lung cancer
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146024 GSE146024] 
+| RNAseq analysis of cell lines established from patient-derived luminal breast cancer xenografts
 | 
 |
 |-
