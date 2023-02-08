@@ -361,8 +361,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Vivian Wang
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852]
+| Human Pluripotent Stem Cell-Derived Neural Cells and Brain Organoids Reveal SARS-CoV-2 Neurotropism Predominates in Choroid Plexus Epithelium
 |
 |
 |-
