@@ -307,8 +307,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Kuan Pang
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159574 GSE159574]
+| Transcriptome sequencing reveals potential roles of ICOS in primary Sjögren’s syndrome.
 |
 |
 |-
