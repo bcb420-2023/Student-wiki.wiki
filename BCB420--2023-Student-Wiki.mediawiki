@@ -295,8 +295,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Huilin Niu
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448]
+| RNAseq analysis of human CD4+ regulatory Tregs and Tconvs in COVID-19 and healthy donors isolated from peripheral blood.
 |
 |
 |-
