@@ -283,8 +283,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Metyu Melkonyan
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110914 GSE110914] 
-| Abnormal neutrophil signature in the blood and pancreas of pre-symptomatic and symptomatic type 1 diabetes
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222GSE131222] 
+| Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer
 | 
 |
 |-
