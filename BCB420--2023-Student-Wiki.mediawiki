@@ -325,8 +325,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Jiayang Sun
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184346 GSE184346]
+| SCD1 Modulates the Skin Homeostasis via Sustaining Hemidesmosomes
 |
 |
 |-
