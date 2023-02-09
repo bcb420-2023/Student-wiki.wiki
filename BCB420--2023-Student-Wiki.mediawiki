@@ -199,8 +199,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Veronica Chang
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124939 GSE124939]
+| Hypersensitive interferon responses in lupus keratinocytes reveal key mechanistic determinants in cutaneous lupus
 |
 |
 |-
