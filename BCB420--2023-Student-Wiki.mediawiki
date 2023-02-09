@@ -267,7 +267,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Annie Liu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138614 GSE138614]
 | Molecular signature of different lesion types in the brain white matter of patients with progressive multiple sclerosis
-| 
+| ✓ Looks good.
 |
 |-
 | Karen Liu
@@ -285,7 +285,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Metyu Melkonyan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222 GSE131222] 
 | Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer
-| 
+| ✓ Looks good.
 |
 |-
 | Angela Ng
@@ -309,7 +309,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kuan Pang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159574 GSE159574]
 | Transcriptome sequencing reveals potential roles of ICOS in primary Sjögren’s syndrome.
-|
+| ✓ Looks good.
 |
 |-
 | Samantha Pang
@@ -327,7 +327,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiayang Sun
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184346 GSE184346]
 | SCD1 Modulates the Skin Homeostasis via Sustaining Hemidesmosomes
-|
+| This is mouse not human.
 |
 |-
 | Benjamin Tudor Price
