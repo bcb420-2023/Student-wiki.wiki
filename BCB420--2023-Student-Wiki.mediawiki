@@ -337,9 +337,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Anna Lai
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202985 GSE202985]
-| ELAVL4 protein reduces Alzheimer's disease symptoms in human neuron cell lines as a translation regular 
-| There is no counts data associated with this dataset.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153873 GSE153873] Updated Feb 09
+| Epigenetic computational approach reveals upregulation genes and chromatin genes related to Alzheimer's disease 
+| There are no counts data associated with this dataset.
 |
 |-
 | Angela Uzelac
