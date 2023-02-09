@@ -265,8 +265,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Annie Liu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111653 GSE111653]
-| Molecular Portrait of Hypoxia in Breast Cancer: A Prognostic Signature and Novel HIF-Regulated Genes
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138614 GSE138614]
+| Molecular signature of different lesion types in the brain white matter of patients with progressive multiple sclerosis
 | 
 |
 |-
