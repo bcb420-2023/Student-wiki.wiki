@@ -243,7 +243,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Helena Jovic
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65018 GSE65018]
 | Staphylococcal alpha-toxin effect on airway epithelial cells
-|
+| No counts data associated with this dataset.
 |
 |-
 | Jae Hyung Jung
@@ -315,7 +315,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Samantha Pang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
 | Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype
-|
+|  ✓ Looks good.
 |
 |-
 | Jun Hyuk Park
