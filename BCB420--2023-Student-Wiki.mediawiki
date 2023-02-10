@@ -200,7 +200,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Veronica Chang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972 GSE111972]
-| Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes. (Updated Feb 9 2023).
+| Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes. (Updated Feb 10 2023).
 | unfortunately I can't see any mappings from the columns in the expression data to the sample labels.  If you can find the conversion in the paper or else where you can use this dataset.
 |
 |-
