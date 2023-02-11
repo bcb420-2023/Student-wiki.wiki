@@ -379,8 +379,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Tianyan Zhou
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162689]
+| A histological and transcriptional characterization of the pancreatic acinar tissue in type 1 diabetes
 |
 |
 |-
