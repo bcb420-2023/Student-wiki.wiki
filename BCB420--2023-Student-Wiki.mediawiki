@@ -396,9 +396,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Wenzhu Ye
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149120 GSE149120]
-| SAM68 promotes Lung adenocarcinoma tumorigenesis by regulating cancer metabolic conversion through alternative splicing
-| sorry, I don't see any counts data in any of the files associated with this dataset.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119827 GSE119827]
+| RNA-seq analysis of control and NRDE2-depleted breast cancer cells
+|
 |
 |}
 
