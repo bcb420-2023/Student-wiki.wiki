@@ -155,6 +155,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wenzhu Ye
 | https://github.com/bcb420-2023/Wenzhu_Ye/wiki
 | https://github.com/bcb420-2023/Wenzhu_Ye
+|-
+| Jiaming Weng
+| https://github.com/bcb420-2023/Jiaming_Weng/wiki
+| https://github.com/bcb420-2023/Jiaming_Weng
 |}
 
 
