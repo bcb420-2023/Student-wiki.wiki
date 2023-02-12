@@ -245,8 +245,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Helena Jovic
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112137 GSE112137] Updated Feb 10
-| Human Cellular Model of Hypoxic Brain Injury of Prematurity
+| [https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE184320 GSE184320] Updated Feb 12
+| Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV
 | No counts data associated with this dataset.
 |
 |-
