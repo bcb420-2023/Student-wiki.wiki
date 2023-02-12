@@ -406,7 +406,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |
 |-
-| Zhou Yue
+| Yue Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217567 GSE217567]
 | CEP120 Promotes Centrosome Amplification And Progression Of Gastric Cancer Via USP54-Mediated Deubiquitination Of PLK4
 |
