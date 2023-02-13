@@ -265,7 +265,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Fangyi Li
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89225 GSE89225]
 | Regulatory T cells exhibit distinct features in human breast cancer
-|
+| ✓ Looks good.
 |
 |-
 | Annie Liu
@@ -283,15 +283,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mingzheng Liu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103923 GSE103923]
 | RNA sequencing of Foxd1Cre;Smo(flox/-) mutant kidneys (Note: this is a mouse dataset which I have asked for permission from the instructor, since this is a paper using mouse to model human disease.)
-|-
-
 |
 |-
 | Metyu Melkonyan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222 GSE131222] 
 | Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer
 | ✓ Looks good.
-|https://github.com/bcb420-2023/Metyu_Melkonyan/tree/main/Assignment%201
+| https://github.com/bcb420-2023/Metyu_Melkonyan/tree/main/Assignment%201
 |-
 | Angela Ng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116250 GSE116250]
@@ -350,7 +348,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Angela Uzelac
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112523 GSE112523]
 | Differential methylation of enhancer at IGF2 is associated with abnormal dopamine synthesis in major psychosis
-|
+| ✓ Looks good.
 |
 |-
 | Shauna Vronces
@@ -386,7 +384,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tianyan Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150621 GSE150621]
 | Gestational diabetes and human amniocytes
-|
+| ✓ Looks good.
 |
 |-
 | Ruicong Zong 
@@ -403,18 +401,19 @@ This repository wiki will be the main location for wiki updates by students in t
 | Wenzhu Ye
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75168 GSE75168]
 | Histone H3 lysine 4 acetylation-methylation dynamics define breast cancer subtypes [RNA-seq]
-|
+|  ✓ Looks good.
 |
 |-
 | Yue Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217567 GSE217567]
 | CEP120 Promotes Centrosome Amplification And Progression Of Gastric Cancer Via USP54-Mediated Deubiquitination Of PLK4
+|  ✓ Looks good.
 |
 |-
 | Jiaming Weng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104406 GSE104406]
 | Aging Human Hematopoietic Stem Cells Manifest Profound Epigenetic Reprogramming of Enhancers That May Predispose to Leukemia (RNA-Seq of HSCe)
-|
+|  ✓ Looks good.
 |
 |}
 
