@@ -290,7 +290,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131222 GSE131222] 
 | Transcriptional control of subtype switching ensures adaptation and growth of pancreatic cancer
 | ✓ Looks good.
-| https://github.com/bcb420-2023/Metyu_Melkonyan/tree/main/Assignment%201
+| https://github.com/bcb420-2023/Metyu_Melkonyan/blob/main/Assignment%201/Assignment1.rmd.nb.html
 |-
 | Angela Ng
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116250 GSE116250]
