@@ -191,8 +191,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Arianne Christina Beauregard
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114597 GSE114597]
+| TRPS1 is a lineage-specific transcriptional dependency in breast cancer [Seq]
 |
 |
 |-
