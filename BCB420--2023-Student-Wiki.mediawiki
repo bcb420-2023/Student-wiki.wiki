@@ -283,6 +283,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mingzheng Liu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103923 GSE103923]
 | RNA sequencing of Foxd1Cre;Smo(flox/-) mutant kidneys (Note: this is a mouse dataset which I have asked for permission from the instructor, since this is a paper using mouse to model human disease.)
+| ✓ Looks good. - make sure to accomodate the fact that it is mouse
 |
 |-
 | Metyu Melkonyan
