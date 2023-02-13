@@ -348,8 +348,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Angela Uzelac
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112523 GSE112523]
+| Differential methylation of enhancer at IGF2 is associated with abnormal dopamine synthesis in major psychosis
 |
 |
 |-
