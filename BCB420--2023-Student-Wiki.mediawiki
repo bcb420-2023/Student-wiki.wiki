@@ -205,13 +205,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | Veronica Chang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972 GSE111972] (Updated Feb 10 2023)
 | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes.
-| unfortunately I can't see any mappings from the columns in the expression data to the sample labels.  If you can find the conversion in the paper or else where you can use this dataset.
+|  ✓ Looks good.
 |
 |-
 | Tatsuya Seamus Corlett
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162564 GSE162564]
 | Targeting p300/CBP axis in lethal prostate cancer
-| ✓ Looks good.
+|  ✓ Looks good.
 |
 |-
 | Jun Ni Du
@@ -221,8 +221,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Shahzada Muhammad Shameel Farooq
-| <s>[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159787 GSE159787]</s> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] ; updated Feb 13
-| <s>Temporal and Spatial Heterogeneity of Host Response to SARS-CoV-2 Pulmonary Infection [gene expression]</s> Gene expression analysis of RECQ1-regulated transcriptome in breast cancer cells.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159787 GSE159787] [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] ; updated Feb 13
+| Temporal and Spatial Heterogeneity of Host Response to SARS-CoV-2 Pulmonary Infection [gene expression] Gene expression analysis of RECQ1-regulated transcriptome in breast cancer cells.
 | ✓ Looks good.
 |
 |-
