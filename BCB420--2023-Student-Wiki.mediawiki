@@ -395,7 +395,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nithilan Manimaran
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148372 GSE148372] Updated Feb 10, could not find publication for previous dataset
 | RNA-Seq of brain metastatic breast cancer cell lines
-| I don't see a publication for this dataset.  Is there one on bioarxiv?
+|  ✓ Looks good.
 |
 |-
 | Wenzhu Ye
