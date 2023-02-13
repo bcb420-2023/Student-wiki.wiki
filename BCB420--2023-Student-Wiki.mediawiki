@@ -221,8 +221,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Shahzada Muhammad Shameel Farooq
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159787 GSE159787]
-| Temporal and Spatial Heterogeneity of Host Response to SARS-CoV-2 Pulmonary Infection [gene expression]
+| <s>[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159787 GSE159787]</s> [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152323 GSE152323] ; updated Feb 13
+| <s>Temporal and Spatial Heterogeneity of Host Response to SARS-CoV-2 Pulmonary Infection [gene expression]</s> Gene expression analysis of RECQ1-regulated transcriptome in breast cancer cells.
 | ✓ Looks good.
 |
 |-
