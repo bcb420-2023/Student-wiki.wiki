@@ -275,8 +275,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Karen Liu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109607 GSE109607]
-| Oligomeric proanthocyanidins (OPCs) target cancer stem-like cells and suppress tumor organoid formation in colorectal cancer
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152418 GSE152418] (Updated Feb 13)
+| Systems biological assessment of immunity to severe and mild COVID-19 infections
 | ✓ Looks good.
 |
 |-
