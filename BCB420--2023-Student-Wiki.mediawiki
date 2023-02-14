@@ -384,7 +384,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162515 GSE162515]
 | Chromatin accessibility associates with protein-RNA correlation in human cancer
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2023/ChengYue_Zhang/blob/main/A1/Assignment1.html
 |-
 | Tianyan Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150621 GSE150621]
