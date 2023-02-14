@@ -269,9 +269,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Annie Liu
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138614 GSE138614]
-| Molecular signature of different lesion types in the brain white matter of patients with progressive multiple sclerosis
-| ✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75011 GSE75011] UPDATED Feb 13
+| Transcriptional Profiling of Th2 Cells Identifies Pathogenic Features Associated with Asthma
+| 
 |
 |-
 | Karen Liu
