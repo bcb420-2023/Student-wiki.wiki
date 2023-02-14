@@ -407,7 +407,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75168 GSE75168]
 | Histone H3 lysine 4 acetylation-methylation dynamics define breast cancer subtypes [RNA-seq]
 |  ✓ Looks good.
-| https://github.com/bcb420-2023/Wenzhu_Ye/blob/main/A1.html
+| https://bcb420-2023.github.io/Wenzhu_Ye/A1.html
 |-
 | Yue Zhou
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217567 GSE217567]
