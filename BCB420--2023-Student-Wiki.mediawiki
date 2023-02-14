@@ -20,6 +20,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki
 | https://github.com/bcb420-2023/ArianneChristina_Beauregard
 |-
+| Yue Zhou
+| https://github.com/bcb420-2023/Yue_Zhou/wiki
+| https://github.com/bcb420-2023/Yue_Zhou
+|-
 | Veronica Chang
 | https://github.com/bcb420-2023/Veronica_Chang/wiki
 | https://github.com/bcb420-2023/Veronica_Chang
@@ -409,6 +413,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217567 GSE217567]
 | CEP120 Promotes Centrosome Amplification And Progression Of Gastric Cancer Via USP54-Mediated Deubiquitination Of PLK4
 |  ✓ Looks good.
+| https://github.com/bcb420-2023/Yue_Zhou/blob/main/assignment1.html
 |
 |-
 | Jiaming Weng
