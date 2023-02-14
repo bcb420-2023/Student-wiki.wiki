@@ -216,7 +216,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162564 GSE162564]
 | Targeting p300/CBP axis in lethal prostate cancer
 |  ✓ Looks good.
-|
+| https://github.com/bcb420-2023/Tatsuya_Corlett/blob/main/a1/A1.html
 |-
 | Jun Ni Du
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE186950 GSE186950]
