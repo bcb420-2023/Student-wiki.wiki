@@ -336,7 +336,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189820 GSE189820] Updated on Feb 12th
 | Gene expression in duodenal biopsy samples from CVID enteropathy patients and healthy controls
 | This is mouse not human.
-|
+| https://github.com/bcb420-2023/Jiayang_Sun/blob/main/Assignment1/BCB420_Assignment_1.html
 |-
 | Benjamin Tudor Price
 | 
