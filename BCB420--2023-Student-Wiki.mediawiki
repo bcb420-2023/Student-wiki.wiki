@@ -318,7 +318,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159574 GSE159574]
 | Transcriptome sequencing reveals potential roles of ICOS in primary Sjögren’s syndrome.
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2023/Kuan_Pang/blob/main/A1/A1.html
 |-
 | Samantha Pang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
