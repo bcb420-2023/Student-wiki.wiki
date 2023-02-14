@@ -390,7 +390,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150621 GSE150621]
 | Gestational diabetes and human amniocytes
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2023/Tianyan_Zhou/blob/main/A1.html
 |-
 | Ruicong Zong 
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102956 GSE102956]
