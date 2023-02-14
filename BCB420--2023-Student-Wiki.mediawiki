@@ -300,7 +300,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116250 GSE116250]
 | RNA-seq of heart failure in human left ventricles
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2023/Angela_Ng/blob/main/A1/A1_data_set_selection_initial_processing.html
 |-
 | Huilin Niu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448]
