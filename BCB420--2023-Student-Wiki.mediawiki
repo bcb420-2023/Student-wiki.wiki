@@ -326,7 +326,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919 GSE198919]
 | Transcriptome and methylation analysis of JMML patients compare to healthy prenatal and postnatal samples
 | ✓ Looks good.
-|
+| https://github.com/bcb420-2023/JunHyuk_Park/blob/main/Assignments/Assignment1/Assignment1.html
 |-
 | Jiayang Sun
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189820 GSE189820] Updated on Feb 12th
