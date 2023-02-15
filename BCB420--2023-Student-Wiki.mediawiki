@@ -306,7 +306,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448]
 | RNAseq analysis of human CD4+ regulatory Tregs and Tconvs in COVID-19 and healthy donors isolated from peripheral blood.
 |  ✓ Looks good.
-|
+| https://github.com/bcb420-2023/CathNiu/blob/main/Assignment1/Assignment1.html
 |-
 | Yasamin Nouri Jelyani
 | 
