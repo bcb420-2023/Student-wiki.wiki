@@ -252,7 +252,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE184320 GSE184320] Updated Feb 12
 | Loss of skin and mucosal CXCR3+ resident memory T cells causes irreversible tissue-confined immunodeficiency in HIV
 | No counts data associated with this dataset.
-|
+| [https://github.com/bcb420-2023/Helena_Jovic/blob/8bc900b5daa954d6e68fc7fa9ae16a5126f8727e/a1/GSE184320.html]
 |-
 | Jae Hyung Jung
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152075 GSE152075]
