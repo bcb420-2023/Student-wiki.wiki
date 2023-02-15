@@ -243,10 +243,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Babak Eric Jadidzadeh
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
+| Transcriptomic of MKD (MUC1 kidney disease) patient compares to normal derived kidney epithelial cells
 |
-|
+| [https://github.com/bcb420-2023/BabakEric_Jadidzadeh/blob/main/r_notebook.nb.html]
 |-
 | Helena Jovic
 | [https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE184320 GSE184320] Updated Feb 12
