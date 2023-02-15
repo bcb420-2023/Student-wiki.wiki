@@ -198,7 +198,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155955 GSE155955]
 | Lipid remodeling in response to methionine stress in MDA-MBA-468 triple-negative breast cancer cells
 |
-|
+| https://github.com/bcb420-2023/ArianneChristina_Beauregard/blob/main/Assignment1/Assignment1.nb.html
 |-
 | Xialon Bu
 | 
