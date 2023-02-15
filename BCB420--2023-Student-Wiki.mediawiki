@@ -420,7 +420,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104406 GSE104406]
 | Aging Human Hematopoietic Stem Cells Manifest Profound Epigenetic Reprogramming of Enhancers That May Predispose to Leukemia (RNA-Seq of HSCe)
 |  ✓ Looks good.
-|
+|-
+| Zixin Lin
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221786 GSE221786]
+| Differentially Expressed Genes in Males and Females with Ankylosing Spondylitis (AS): Discrete Effectors in IL-17-producing Cells of Patients with AS.
+|  ✓ Looks good.
+| https://github.com/bcb420-2023/Zixin_Lin/blob/2c9fcd86d2cd2aba586ab55b648de9d7b97df7c5/BCB420-A1.html
 |}
 
 == Homework Assignment - Due Feb 28, 2023 ==
