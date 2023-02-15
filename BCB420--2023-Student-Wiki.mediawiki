@@ -396,7 +396,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102956 GSE102956]
 | APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types
 | ✓ Looks good.
-| https://github.com/bcb420-2023/Ruicong_Zong/blob/main/A1.html
+| https://github.com/bcb420-2023/Ruicong_Zong/blob/main/A1/A1.html
 | Nithilan Manimaran
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148372 GSE148372] Updated Feb 10, could not find publication for previous dataset
 | RNA-Seq of brain metastatic breast cancer cell lines
