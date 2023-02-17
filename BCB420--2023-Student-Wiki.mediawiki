@@ -261,9 +261,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2023/JaeHyung_Jung/blob/main/Assignment1/A1.html]
 |-
 | Wing Lam
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155257 GSE155257]
-| MicroRNA Analysis of Human Stroke Brain Tissue Resected during Decompressive Craniectomy/Stroke-Ectomy Surgery
-| ✓ Looks good.
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122709 GSE122709] (Updated!! Previous dataset GSE155257 counts data does not specify which sample it belongs to)
+| LncRNA Expression Profiling of Ischemic Stroke During the Transition From the Acute to Subacute Stage
+| 
 |
 |-
 | Fangyi Li
