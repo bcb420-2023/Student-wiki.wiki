@@ -312,7 +312,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119827 GSE119827]
 | RNA-seq analysis of control and NRDE2-depleted breast cancer cells
 |  
-| https://github.com/bcb420-2023/Huilin_Niu/blob/main/Assignment1/Assignment1.html
+| https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.html
 |
 |
 |-
