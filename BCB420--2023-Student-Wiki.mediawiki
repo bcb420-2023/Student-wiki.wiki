@@ -309,7 +309,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/Huilin_Niu/blob/main/Assignment1/Assignment1.html
 |-
 | Yasamin Nouri Jelyani
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117452GSE117452]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117452 GSE117452]
 | Differences in microRNA expression in breast cancer between women of African and European ancestry
 |  
 | https://github.com/bcb420-2023/Yasamin_NouriJelyani/blob/main/assignment1/a1_notebook.html
