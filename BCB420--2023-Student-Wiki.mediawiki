@@ -326,7 +326,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158752 GSE158752]
 | Expression of SARS-CoV-2 receptor ACE2 and coincident host response signature varies by asthma inflammatory phenotype
 |  ✓ Looks good.
-|
+|https://github.com/bcb420-2023/Samantha_Pang/blob/main/Assignment%201/Assignment_1.html
 |-
 | Jun Hyuk Park
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198919 GSE198919]
