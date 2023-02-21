@@ -240,7 +240,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166474 GSE166474]
 | A Competing Endogenous RNA Network in Circulating Extracellular Vesicles Reveals Differentially-expressed Functional lncRNA in Human Subjects with Metabolic Syndrome
 | ✓ Looks good.
-|
+|https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1_draftttt.html
 |-
 | Babak Eric Jadidzadeh
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129943 GSE129943]
