@@ -455,4 +455,8 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Metyu_Melkonyan/wiki/Homeworks  OncoKB]
 | Metyu Melkonyan
+|-
+| [https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork2---Annotation-sources GeneCards(GC) ]
+| Maryam Hasanzadehkiabi 
+|-
 |}
