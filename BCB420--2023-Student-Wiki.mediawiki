@@ -360,7 +360,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Shauna Vronces
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197685 GSE197685]
-| RNA-Seq to identify genes expressed by islets in response to metabolic and inflammatory stress and the role of CN/NFAT | signaling in this response
+| RNA-Seq to identify genes expressed by islets in response to metabolic and inflammatory stress and the role of CN/NFAT signaling in this response
 |
 |-
 | Ruoxuan (Rochelle) Wang
