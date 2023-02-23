@@ -341,8 +341,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/Jiayang_Sun/blob/main/Assignment1/BCB420_Assignment_1.html
 |-
 | Benjamin Tudor Price
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164122] Updated Feb 22nd
-| Transcriptome profiles of different light-signaling mutants
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164122 GSE164122] Updated Feb 22nd
+| Transcriptome profiles of different light-signaling mutants.
 |
 | https://github.com/bcb420-2023/BenjaminTudor_Price/blob/main/A1/A1_Script.html
 |-
