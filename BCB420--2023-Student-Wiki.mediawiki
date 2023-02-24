@@ -459,7 +459,7 @@ See quercus for details.
 | [https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork2---Annotation-sources GeneCards(GC) ]
 | Maryam Hasanzadehkiabi 
 |-
-| [ DisGeNET ]
+| [https://github.com/bcb420-2023/Helena_Jovic/wiki/Journal-Entry-%232:-Annotation DisGeNET ]
 | Helena Jovic 
 |-
 | [https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources pathDIP]
