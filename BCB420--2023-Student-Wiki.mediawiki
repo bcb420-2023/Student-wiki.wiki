@@ -465,7 +465,7 @@ See quercus for details.
 | [https://github.com/bcb420-2023/Vivian_Wang/wiki/3.1-Annotation-sources pathDIP]
 | Vivian Wang
 |-
-| [https://github.com/bcb420-2023/Veronica_Chang/wiki/J2:-Annotation-sources]
+| [https://github.com/bcb420-2023/Veronica_Chang/wiki/J2:-Annotation-sources PANTHER]
 | Veronica Chang
 |-
 |}
