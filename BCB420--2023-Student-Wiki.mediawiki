@@ -472,4 +472,5 @@ See quercus for details.
 | Annie Liu 
 |-
 | [https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Annotation-source:-UniProtKB UniprotKB]
+| Tianyan Zhou
 |}
