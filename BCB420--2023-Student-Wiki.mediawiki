@@ -476,4 +476,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Kuan_Pang/wiki/5.Annotation_sources MSigDB]
 | Kuan Pang
+|-
+| [https://github.com/bcb420-2023/Angela_Ng/wiki/Homework-Assignment:-Annotation-Sources OMIM]
+| Angela Ng
 |}
