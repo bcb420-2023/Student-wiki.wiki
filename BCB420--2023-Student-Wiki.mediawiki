@@ -473,4 +473,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Annotation-source:-UniProtKB UniprotKB]
 | Tianyan Zhou
+|-
+| [https://github.com/bcb420-2023/Kuan_Pang/wiki/5.Annotation_sources.md MSigDB]
+| Kuan Pang
 |}
