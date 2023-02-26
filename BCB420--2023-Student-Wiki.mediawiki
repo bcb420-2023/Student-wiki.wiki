@@ -479,4 +479,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Angela_Ng/wiki/Homework-Assignment:-Annotation-Sources OMIM]
 | Angela Ng
+|-
+| [https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/4-Homework-Assignment:-Annotation-Sources GeneMANIA]
+| Arianne Christina Beauregard
 |}
