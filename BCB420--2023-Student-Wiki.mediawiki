@@ -497,4 +497,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Annotation-Source:-Human-Phenotype-Ontology-(HPO) HPO]
 | ChengYue Zhang
+|-
+| [https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Annotation-Source:-Human-Phenotype-Ontology-(HPO) GENCODE]
+| Mingzheng Liu
 |}
