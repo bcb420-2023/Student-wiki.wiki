@@ -491,7 +491,4 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Wing_Lam/wiki/2.1-Annotation-sources-homework-assignment Interpro]
 | Wing Lam
-|-
-| [ClinVar](https://github.com/bcb420-2023/Karen_Liu/wiki/4.-Annotation-Sources-(ClinVar))
-| Karen Liu
 |}
