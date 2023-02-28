@@ -494,4 +494,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Karen_Liu/wiki/4.-Annotation-Sources-(ClinVar) Clinvar]
 | Karen Liu
+|-
+| [https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Homework-assignment-(Journal-entry)---Annotation-sources HPO]
+| ChengYue Zhang
 |}
