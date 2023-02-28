@@ -488,4 +488,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Fangyi_Li/wiki/JE2-Annotation-Sources Ensembl]
 | Fangyi Li
+|-
+| [https://github.com/bcb420-2023/Wing_Lam/wiki/2.1-Annotation-sources-homework-assignment Interpro]
+| Wing Lam
 |}
