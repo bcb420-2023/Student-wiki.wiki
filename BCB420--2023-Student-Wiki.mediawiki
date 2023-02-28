@@ -500,4 +500,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Mingzheng_Liu/wiki/Journal-%235:-Annotation-sources(GENCODE) GENCODE]
 | Mingzheng Liu
+|-
+| [https://github.com/bcb420-2023/Nithilan_Manimaran/wiki/Annotation-Sources IntAct]
+| Nithilan Manimaran
 |}
