@@ -444,7 +444,7 @@ See quercus for details.
 | [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
 |-
-| [https://github.com/bcb420-2023/Jiaming_Weng/wiki/KEGG-annotation-resource Kyoto Encyclopedia of Genes and Genomes (KEGG) ]
+| [https://github.com/bcb420-2023/Jiaming_Weng/wiki/Annotation-Resource-KEGG Kyoto Encyclopedia of Genes and Genomes (KEGG) ]
 | Jiaming Weng
 |-
 | [https://github.com/bcb420-2023/Jielin_Yang/wiki/Annotation-Sources DAVID]
