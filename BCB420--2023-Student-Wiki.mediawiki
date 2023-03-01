@@ -506,4 +506,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Annotation-Source GTEx]
 | Shahzada Muhammad Shameel Farooq
+|-
+| [https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki/Feb.-28,-2023#journal-entry-homework-assignment University of California at Santa Cruz Human Genome Browser]
+| Babak Eric Jadidzadeh
 |}
