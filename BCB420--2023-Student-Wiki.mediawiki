@@ -201,10 +201,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2023/ArianneChristina_Beauregard/blob/main/Assignment1/Assignment1.nb.html
 |-
 | Xialon Bu
-| 
-| 
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224681 GSE224681]
+| Tumor associated macrophages (TAMs) can process chemotherapeutic agents.
 |
-|
+| https://github.com/bcb420-2023/Xiaolin_Bu/blob/main/Assignment1.html
 |-
 | Veronica Chang
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972 GSE111972] (Updated Feb 10 2023)
