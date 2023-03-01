@@ -510,6 +510,6 @@ See quercus for details.
 | [https://github.com/bcb420-2023/BabakEric_Jadidzadeh/wiki/Feb.-28,-2023#journal-entry-homework-assignment University of California at Santa Cruz Human Genome Browser]
 | Babak Eric Jadidzadeh
 |-
-| (HPA)[https://github.com/bcb420-2023/Xiaolin_Bu/wiki/The-Human-Protein-Atlas]
+| [https://github.com/bcb420-2023/Xiaolin_Bu/wiki/The-Human-Protein-Atlas HPA]
 | Xiaolin_Bu
 |}
