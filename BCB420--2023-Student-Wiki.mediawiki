@@ -516,6 +516,6 @@ See quercus for details.
 | [https://github.com/bcb420-2023/Samantha_Pang/wiki/3.1-Annotation-sources WebGestalt]
 | Samantha Pang
 |-
-| [https://motifmap.ics.uci.edu Motifmap]
+| [https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework2 Motifmap]
 | Ruicong Zong 
 |}
