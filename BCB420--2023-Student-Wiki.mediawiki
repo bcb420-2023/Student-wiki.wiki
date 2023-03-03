@@ -518,4 +518,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework2 Motifmap]
 | Ruicong Zong 
+|-
+| [https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.2-Annotation-Source HGMD]
+| Tatsuya Seamus Corlett
 |}
