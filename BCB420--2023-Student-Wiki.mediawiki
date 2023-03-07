@@ -516,7 +516,7 @@ See quercus for details.
 | [https://github.com/bcb420-2023/Samantha_Pang/wiki/3.1-Annotation-sources WebGestalt]
 | Samantha Pang
 |-
-| [https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%233-Annotation-Sources The Cancer Gene Census (CGC)]
+| [https://github.com/bcb420-2023/Anna_Lai/wiki/Entry-%233-Annotation-Sources COSMIC]
 | Anna Lai
 |-
 | [https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework2 Motifmap]
