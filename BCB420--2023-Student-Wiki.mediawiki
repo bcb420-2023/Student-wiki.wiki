@@ -521,4 +521,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.2-Annotation-Source HGMD]
 | Tatsuya Seamus Corlett
+|-
+| [https://github.com/bcb420-2023/Angela_Uzelac/wiki/Annotation-Source:-CommonMind The CommonMind Consortium]
+| Angela Uzelac
 |}
