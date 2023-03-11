@@ -527,4 +527,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2023/Angela_Uzelac/wiki/Annotation-Source:-CommonMind The CommonMind Consortium]
 | Angela Uzelac
+|-
+| [https://github.com/bcb420-2023/JunNi_Du/wiki/Journal-Entry-%235:-(HW)-Annotation-Sources:-gnomAD gnomAD]
+| Jun Ni Du
 |}
