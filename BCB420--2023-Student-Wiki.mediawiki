@@ -533,7 +533,8 @@ See quercus for details.
 |-
 |[https://github.com/bcb420-2023/Yasamin_NouriJelyani/wiki/Journal-Entry-5,-Annotation-Source:-NCBI-Gene NCBI Gene]
 | Yasamin Nouri Jelyani
-|}
+|
 |-
 |[https://github.com/bcb420-2023/Huilin_Niu/wiki/Annotation-Resources InnateDB]
 | Huilin Niu
+|}
