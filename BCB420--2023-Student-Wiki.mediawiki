@@ -535,5 +535,5 @@ See quercus for details.
 | Yasamin Nouri Jelyani
 |}
 |-
-| [https://github.com/bcb420-2023/Huilin_Niu/wiki/Annotation-Resources:-InnateDB]
+|[https://github.com/bcb420-2023/Huilin_Niu/wiki/Annotation-Resources,-Annotation-Source:-InnateDB]
 | Huilin Niu
