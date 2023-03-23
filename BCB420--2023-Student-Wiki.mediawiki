@@ -537,4 +537,8 @@ See quercus for details.
 |-
 |[https://github.com/bcb420-2023/Huilin_Niu/wiki/Annotation-Resources InnateDB]
 | Huilin Niu
+|-
+|[https://github.com/bcb420-2023/JaeHyung_Jung/wiki/Annotation-Source]
+| Jae Hyung Jung
+| -
 |}
